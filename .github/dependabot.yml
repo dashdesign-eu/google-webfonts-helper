@@ -1,0 +1,127 @@
+{
+  "version": 2,
+  "updates": [
+    {
+      "package-ecosystem": "docker",
+      "directories": [
+        "/",
+        "/infra/security-runtime-tools"
+      ],
+      "schedule": {
+        "interval": "cron",
+        "cronjob": "15 0 * * *",
+        "timezone": "Europe/Berlin"
+      },
+      "open-pull-requests-limit": 2,
+      "ignore": [
+        {
+          "dependency-name": "*",
+          "update-types": [
+            "version-update:semver-major"
+          ]
+        }
+      ],
+      "groups": {
+        "nightly-compatible": {
+          "patterns": [
+            "*"
+          ],
+          "update-types": [
+            "minor",
+            "patch"
+          ]
+        },
+        "nightly-security": {
+          "patterns": [
+            "*"
+          ],
+          "applies-to": "security-updates"
+        }
+      },
+      "commit-message": {
+        "prefix": "deps"
+      }
+    },
+    {
+      "package-ecosystem": "github-actions",
+      "directories": [
+        "/"
+      ],
+      "schedule": {
+        "interval": "cron",
+        "cronjob": "15 0 * * *",
+        "timezone": "Europe/Berlin"
+      },
+      "open-pull-requests-limit": 2,
+      "ignore": [
+        {
+          "dependency-name": "*",
+          "update-types": [
+            "version-update:semver-major"
+          ]
+        }
+      ],
+      "groups": {
+        "nightly-compatible": {
+          "patterns": [
+            "*"
+          ],
+          "update-types": [
+            "minor",
+            "patch"
+          ]
+        },
+        "nightly-security": {
+          "patterns": [
+            "*"
+          ],
+          "applies-to": "security-updates"
+        }
+      },
+      "commit-message": {
+        "prefix": "deps"
+      }
+    },
+    {
+      "package-ecosystem": "npm",
+      "directories": [
+        "/",
+        "/client/native"
+      ],
+      "schedule": {
+        "interval": "cron",
+        "cronjob": "15 0 * * *",
+        "timezone": "Europe/Berlin"
+      },
+      "open-pull-requests-limit": 2,
+      "ignore": [
+        {
+          "dependency-name": "*",
+          "update-types": [
+            "version-update:semver-major"
+          ]
+        }
+      ],
+      "groups": {
+        "nightly-compatible": {
+          "patterns": [
+            "*"
+          ],
+          "update-types": [
+            "minor",
+            "patch"
+          ]
+        },
+        "nightly-security": {
+          "patterns": [
+            "*"
+          ],
+          "applies-to": "security-updates"
+        }
+      },
+      "commit-message": {
+        "prefix": "deps"
+      }
+    }
+  ]
+}
